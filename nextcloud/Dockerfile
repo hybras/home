@@ -1,4 +1,4 @@
-FROM nextcloud:24
+FROM nextcloud:35
 
 RUN apt-get update && \
     apt-get install --no-install-recommends -y ffmpeg && \
