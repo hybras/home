@@ -11,7 +11,7 @@ configs:
 
 services:
   invidious-db:
-    image: postgres:14
+    image: postgres:19
     container_name: invidious-db
     restart: unless-stopped
     volumes:
