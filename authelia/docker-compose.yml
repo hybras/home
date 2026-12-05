@@ -96,7 +96,7 @@ services:
     mem_limit: 20MiB
 
   db:
-    image: postgres:18
+    image: postgres:19
     restart: unless-stopped
     container_name: 'authelia-db'
     networks:
